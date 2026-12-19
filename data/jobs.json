@@ -1,0 +1,359 @@
+{
+  "updated_utc": "2026-12-19T10:41:36Z",
+  "updated_ist": "19 Dec 2026, 04:11 PM IST",
+  "max_days": 30,
+  "total": 23,
+  "counts": {
+    "hyderabad": 6,
+    "remote_india": 9,
+    "remote_global": 8
+  },
+  "sources": [
+    {
+      "name": "Deloitte South Asia",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "name": "Deloitte USI",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "name": "EY Careers",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "name": "Novartis (Workday)",
+      "status": "ok",
+      "count": 1
+    },
+    {
+      "name": "Capgemini",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "name": "DXC Luxoft",
+      "status": "ok",
+      "count": 2
+    },
+    {
+      "name": "SAPSecurity.in",
+      "status": "ok",
+      "count": 16
+    },
+    {
+      "name": "Workable",
+      "status": "ok",
+      "count": 0
+    },
+    {
+      "name": "Remotive & Jobicy",
+      "status": "ok",
+      "count": 0
+    }
+  ],
+  "jobs": [
+    {
+      "title": "T&T_ET&P_Senior Consultant_SAP Security & GRC AC _Hyderabad",
+      "company": "Deloitte South Asia",
+      "location": "Hyderabad, IN",
+      "location_bucket": "hyderabad",
+      "track": "SAP GRC Access Control",
+      "url": "https://southasiacareers.deloitte.com/job/Hyderabad-T&T_ET&P_Senior-Consultant_SAP-Security-&-GRC-AC-_Hyderabad/58227344/",
+      "source": "Deloitte South Asia",
+      "posted": "2026-12-18",
+      "age_days": 1,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "Cyber - ES - SAP Security GRC AC - Secure AI - Consultant/Senior Consultant - Re Engage",
+      "company": "Deloitte USI",
+      "location": "Hyderabad, India (Deloitte USI)",
+      "location_bucket": "hyderabad",
+      "track": "SAP GRC Access Control",
+      "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH-FY27-Consulting-Services-Cyber-ES-SAP-Security-GRC-AC-Secure-AI-Consultant-Senior-Consultant-Re-Engage/378624",
+      "source": "Deloitte USI",
+      "posted": "2026-12-16",
+      "age_days": 3,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "Senior Executive | ITGC - SAP GRC | Hyderabad | Sustainability & Emerging Assurance",
+      "company": "Deloitte South Asia",
+      "location": "Hyderabad, IN",
+      "location_bucket": "hyderabad",
+      "track": "SoD Remediation & ITGC",
+      "url": "https://southasiacareers.deloitte.com/job/Hyderabad-Senior-Executive-ITGC-SAP-GRC-Hyderabad-Sustainability-&-Emerging-Assurance/60508344/",
+      "source": "Deloitte South Asia",
+      "posted": "2026-12-16",
+      "age_days": 3,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "Associate Director - Security & Identity Access",
+      "company": "Novartis",
+      "location": "Hyderabad (Office)",
+      "location_bucket": "hyderabad",
+      "track": "SAP Security Architect",
+      "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Associate-Director---Security---Identity-Access_REQ-10093861",
+      "source": "Novartis (Workday)",
+      "posted": "2026-11-30",
+      "age_days": 19,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "GRC-SAP-Security-Senior",
+      "company": "EY (EY GDS)",
+      "location": "Hyderabad, TG, IN, 500081",
+      "location_bucket": "hyderabad",
+      "track": "SAP GRC Access Control",
+      "url": "https://careers.ey.com/ey/job/Hyderabad-GRC-SAP-Security-Senior-TG-500081/1446027733/",
+      "source": "EY Careers",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "TechOps-SAP-Security-Authorization-IAM-senior",
+      "company": "EY (EY GDS)",
+      "location": "Hyderabad, TG, IN, 500081",
+      "location_bucket": "hyderabad",
+      "track": "SAP IAM & Access Governance",
+      "url": "https://careers.ey.com/ey/job/Hyderabad-TechOps-SAP-Security-Authorization-IAM-senior-TG-500081/1459269633/",
+      "source": "EY Careers",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "SAP Access Management Consultant",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (India)",
+      "location_bucket": "remote-india",
+      "track": "SAP IAM & Access Governance",
+      "url": "https://www.sapsecurity.in/careers/sap-access-management-consultant",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "SAP Authorization Consultant",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (India)",
+      "location_bucket": "remote-india",
+      "track": "SAP Security & Authorizations",
+      "url": "https://www.sapsecurity.in/careers/sap-authorization-consultant",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "SAP GRC Consultant",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (India)",
+      "location_bucket": "remote-india",
+      "track": "SAP GRC Access Control",
+      "url": "https://www.sapsecurity.in/careers/sap-grc-consultant",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "SAP GRC Consultant (Contract)",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (India)",
+      "location_bucket": "remote-india",
+      "track": "SAP GRC Access Control",
+      "url": "https://www.sapsecurity.in/careers/sap-grc-consultant-contract",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Contract / Freelance",
+      "snippet": ""
+    },
+    {
+      "title": "SAP S/4HANA Security Consultant (Contract)",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (India)",
+      "location_bucket": "remote-india",
+      "track": "S/4HANA & Fiori Security",
+      "url": "https://www.sapsecurity.in/careers/sap-s4hana-security-consultant-contract",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Contract / Freelance",
+      "snippet": ""
+    },
+    {
+      "title": "SAP S/4HANA Security Lead",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (India)",
+      "location_bucket": "remote-india",
+      "track": "S/4HANA & Fiori Security",
+      "url": "https://www.sapsecurity.in/careers/sap-s4hana-security-lead",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "SAP Security Architect",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (India)",
+      "location_bucket": "remote-india",
+      "track": "SAP Security Architect",
+      "url": "https://www.sapsecurity.in/careers/sap-security-architect",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "SAP Security Consultant",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (India)",
+      "location_bucket": "remote-india",
+      "track": "SAP Security & Authorizations",
+      "url": "https://www.sapsecurity.in/careers/sap-security-consultant",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "SAP Security and Authorization Consultant",
+      "company": "DXC Luxoft",
+      "location": "Remote (India)",
+      "location_bucket": "remote-india",
+      "track": "SAP Security & Authorizations",
+      "url": "https://career.luxoft.com/jobs/sap-security-and-authorization-consultant-30432",
+      "source": "DXC Luxoft",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "SAP Access Management Consultant (Remote)",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (Global)",
+      "location_bucket": "remote-global",
+      "track": "SAP IAM & Access Governance",
+      "url": "https://www.sapsecurity.in/careers/sap-access-management-consultant-remote-global",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "SAP Authorization Consultant (Freelance)",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (Global)",
+      "location_bucket": "remote-global",
+      "track": "SAP Security & Authorizations",
+      "url": "https://www.sapsecurity.in/careers/sap-authorization-consultant-freelance",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Contract / Freelance",
+      "snippet": ""
+    },
+    {
+      "title": "SAP Authorization Consultant (Remote)",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (Global)",
+      "location_bucket": "remote-global",
+      "track": "SAP Security & Authorizations",
+      "url": "https://www.sapsecurity.in/careers/sap-authorization-consultant-remote-global",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "SAP GRC Consultant (Contract, Remote)",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (Global)",
+      "location_bucket": "remote-global",
+      "track": "SAP GRC Access Control",
+      "url": "https://www.sapsecurity.in/careers/sap-grc-consultant-contract-remote-global",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Contract / Freelance",
+      "snippet": ""
+    },
+    {
+      "title": "SAP S/4HANA Security Consultant (Contract, Remote)",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (Global)",
+      "location_bucket": "remote-global",
+      "track": "S/4HANA & Fiori Security",
+      "url": "https://www.sapsecurity.in/careers/sap-s4hana-security-consultant-contract-remote-global",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Contract / Freelance",
+      "snippet": ""
+    },
+    {
+      "title": "SAP S/4HANA Security Lead (Remote)",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (Global)",
+      "location_bucket": "remote-global",
+      "track": "S/4HANA & Fiori Security",
+      "url": "https://www.sapsecurity.in/careers/sap-s4hana-security-lead-remote-global",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "SAP Security Architect (Remote)",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (Global)",
+      "location_bucket": "remote-global",
+      "track": "SAP Security Architect",
+      "url": "https://www.sapsecurity.in/careers/sap-security-architect-remote-global",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Full-time",
+      "snippet": ""
+    },
+    {
+      "title": "SAP Security Consultant (Remote)",
+      "company": "SAPSecurity.in (Specialist Consulting)",
+      "location": "Remote (Global)",
+      "location_bucket": "remote-global",
+      "track": "SAP Security & Authorizations",
+      "url": "https://www.sapsecurity.in/careers/sap-security-consultant-remote-global",
+      "source": "SAPSecurity.in",
+      "posted": null,
+      "age_days": null,
+      "work_type": "Full-time",
+      "snippet": ""
+    }
+  ]
+}
