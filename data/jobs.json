@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-21T06:24:07Z",
-  "updated_ist": "21 Dec 2026, 11:54 AM IST",
+  "updated_utc": "2026-12-22T07:05:17Z",
+  "updated_ist": "22 Dec 2026, 12:35 PM IST",
   "max_days": 30,
-  "total": 23,
+  "total": 22,
   "counts": {
-    "hyderabad": 6,
+    "hyderabad": 5,
     "remote_india": 9,
     "remote_global": 8
   },
@@ -22,7 +22,7 @@
     {
       "name": "EY Careers",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "Novartis (Workday)",
@@ -65,7 +65,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Hyderabad-T&T_ET&P_Senior-Consultant_SAP-Security-&-GRC-AC-_Hyderabad/58227344/",
       "source": "Deloitte South Asia",
       "posted": "2026-12-18",
-      "age_days": 3,
+      "age_days": 4,
       "work_type": "Full-time",
       "snippet": ""
     },
@@ -78,7 +78,7 @@
       "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH-FY27-Consulting-Services-Cyber-ES-SAP-Security-GRC-AC-Secure-AI-Consultant-Senior-Consultant-Re-Engage/378624",
       "source": "Deloitte USI",
       "posted": "2026-12-16",
-      "age_days": 5,
+      "age_days": 6,
       "work_type": "Full-time",
       "snippet": ""
     },
@@ -91,7 +91,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Hyderabad-Senior-Executive-ITGC-SAP-GRC-Hyderabad-Sustainability-&-Emerging-Assurance/60508344/",
       "source": "Deloitte South Asia",
       "posted": "2026-12-16",
-      "age_days": 5,
+      "age_days": 6,
       "work_type": "Full-time",
       "snippet": ""
     },
@@ -104,20 +104,7 @@
       "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Associate-Director---Security---Identity-Access_REQ-10093861",
       "source": "Novartis (Workday)",
       "posted": "2026-12-01",
-      "age_days": 20,
-      "work_type": "Full-time",
-      "snippet": ""
-    },
-    {
-      "title": "GRC-SAP-Security-Senior",
-      "company": "EY (EY GDS)",
-      "location": "Hyderabad, TG, IN, 500081",
-      "location_bucket": "hyderabad",
-      "track": "SAP GRC Access Control",
-      "url": "https://careers.ey.com/ey/job/Hyderabad-GRC-SAP-Security-Senior-TG-500081/1446027733/",
-      "source": "EY Careers",
-      "posted": null,
-      "age_days": null,
+      "age_days": 21,
       "work_type": "Full-time",
       "snippet": ""
     },
