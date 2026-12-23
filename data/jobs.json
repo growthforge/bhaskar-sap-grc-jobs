@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-22T07:05:17Z",
-  "updated_ist": "22 Dec 2026, 12:35 PM IST",
+  "updated_utc": "2026-12-23T06:36:09Z",
+  "updated_ist": "23 Dec 2026, 12:06 PM IST",
   "max_days": 30,
-  "total": 22,
+  "total": 21,
   "counts": {
-    "hyderabad": 5,
+    "hyderabad": 4,
     "remote_india": 9,
     "remote_global": 8
   },
@@ -17,7 +17,7 @@
     {
       "name": "Deloitte USI",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "EY Careers",
@@ -65,20 +65,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Hyderabad-T&T_ET&P_Senior-Consultant_SAP-Security-&-GRC-AC-_Hyderabad/58227344/",
       "source": "Deloitte South Asia",
       "posted": "2026-12-18",
-      "age_days": 4,
-      "work_type": "Full-time",
-      "snippet": ""
-    },
-    {
-      "title": "Cyber - ES - SAP Security GRC AC - Secure AI - Consultant/Senior Consultant - Re Engage",
-      "company": "Deloitte USI",
-      "location": "Hyderabad, India (Deloitte USI)",
-      "location_bucket": "hyderabad",
-      "track": "SAP GRC Access Control",
-      "url": "https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/USI-EH-FY27-Consulting-Services-Cyber-ES-SAP-Security-GRC-AC-Secure-AI-Consultant-Senior-Consultant-Re-Engage/378624",
-      "source": "Deloitte USI",
-      "posted": "2026-12-16",
-      "age_days": 6,
+      "age_days": 5,
       "work_type": "Full-time",
       "snippet": ""
     },
@@ -91,7 +78,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Hyderabad-Senior-Executive-ITGC-SAP-GRC-Hyderabad-Sustainability-&-Emerging-Assurance/60508344/",
       "source": "Deloitte South Asia",
       "posted": "2026-12-16",
-      "age_days": 6,
+      "age_days": 7,
       "work_type": "Full-time",
       "snippet": ""
     },
@@ -104,7 +91,7 @@
       "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Associate-Director---Security---Identity-Access_REQ-10093861",
       "source": "Novartis (Workday)",
       "posted": "2026-12-01",
-      "age_days": 21,
+      "age_days": 22,
       "work_type": "Full-time",
       "snippet": ""
     },
