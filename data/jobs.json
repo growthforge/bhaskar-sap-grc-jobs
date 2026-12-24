@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-23T06:36:09Z",
-  "updated_ist": "23 Dec 2026, 12:06 PM IST",
+  "updated_utc": "2026-12-24T06:46:56Z",
+  "updated_ist": "24 Dec 2026, 12:16 PM IST",
   "max_days": 30,
-  "total": 21,
+  "total": 20,
   "counts": {
-    "hyderabad": 4,
+    "hyderabad": 3,
     "remote_india": 9,
     "remote_global": 8
   },
@@ -12,7 +12,7 @@
     {
       "name": "Deloitte South Asia",
       "status": "ok",
-      "count": 2
+      "count": 1
     },
     {
       "name": "Deloitte USI",
@@ -65,20 +65,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Hyderabad-T&T_ET&P_Senior-Consultant_SAP-Security-&-GRC-AC-_Hyderabad/58227344/",
       "source": "Deloitte South Asia",
       "posted": "2026-12-18",
-      "age_days": 5,
-      "work_type": "Full-time",
-      "snippet": ""
-    },
-    {
-      "title": "Senior Executive | ITGC - SAP GRC | Hyderabad | Sustainability & Emerging Assurance",
-      "company": "Deloitte South Asia",
-      "location": "Hyderabad, IN",
-      "location_bucket": "hyderabad",
-      "track": "SoD Remediation & ITGC",
-      "url": "https://southasiacareers.deloitte.com/job/Hyderabad-Senior-Executive-ITGC-SAP-GRC-Hyderabad-Sustainability-&-Emerging-Assurance/60508344/",
-      "source": "Deloitte South Asia",
-      "posted": "2026-12-16",
-      "age_days": 7,
+      "age_days": 6,
       "work_type": "Full-time",
       "snippet": ""
     },
@@ -91,7 +78,7 @@
       "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Associate-Director---Security---Identity-Access_REQ-10093861",
       "source": "Novartis (Workday)",
       "posted": "2026-12-01",
-      "age_days": 22,
+      "age_days": 23,
       "work_type": "Full-time",
       "snippet": ""
     },
