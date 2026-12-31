@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2026-12-30T07:21:44Z",
-  "updated_ist": "30 Dec 2026, 12:51 PM IST",
+  "updated_utc": "2026-12-31T07:26:25Z",
+  "updated_ist": "31 Dec 2026, 12:56 PM IST",
   "max_days": 30,
-  "total": 19,
+  "total": 18,
   "counts": {
-    "hyderabad": 2,
+    "hyderabad": 1,
     "remote_india": 9,
     "remote_global": 8
   },
@@ -22,7 +22,7 @@
     {
       "name": "EY Careers",
       "status": "ok",
-      "count": 1
+      "count": 0
     },
     {
       "name": "Novartis (Workday)",
@@ -65,20 +65,7 @@
       "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Associate-Director---Security---Identity-Access_REQ-10093861",
       "source": "Novartis (Workday)",
       "posted": "2026-12-01",
-      "age_days": 29,
-      "work_type": "Full-time",
-      "snippet": ""
-    },
-    {
-      "title": "TechOps-SAP-Security-Authorization-IAM-senior",
-      "company": "EY (EY GDS)",
-      "location": "Hyderabad, TG, IN, 500081",
-      "location_bucket": "hyderabad",
-      "track": "SAP IAM & Access Governance",
-      "url": "https://careers.ey.com/ey/job/Hyderabad-TechOps-SAP-Security-Authorization-IAM-senior-TG-500081/1459269633/",
-      "source": "EY Careers",
-      "posted": null,
-      "age_days": null,
+      "age_days": 30,
       "work_type": "Full-time",
       "snippet": ""
     },
