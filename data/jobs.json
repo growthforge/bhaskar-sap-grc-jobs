@@ -1,10 +1,10 @@
 {
-  "updated_utc": "2027-01-01T07:41:34Z",
-  "updated_ist": "01 Jan 2027, 01:11 PM IST",
+  "updated_utc": "2027-01-02T07:13:25Z",
+  "updated_ist": "02 Jan 2027, 12:43 PM IST",
   "max_days": 30,
-  "total": 19,
+  "total": 18,
   "counts": {
-    "hyderabad": 2,
+    "hyderabad": 1,
     "remote_india": 9,
     "remote_global": 8
   },
@@ -26,8 +26,9 @@
     },
     {
       "name": "Novartis (Workday)",
-      "status": "ok",
-      "count": 1
+      "status": "error",
+      "count": 0,
+      "error": "Expecting value: line 1 column 1 (char 0)"
     },
     {
       "name": "Capgemini",
@@ -65,20 +66,7 @@
       "url": "https://southasiacareers.deloitte.com/job/Hyderabad-T&T_ET&P_Senior-Consultant_SAP-Security-&-GRC-AC-_Hyderabad/58227344/",
       "source": "Deloitte South Asia",
       "posted": "2026-12-18",
-      "age_days": 14,
-      "work_type": "Full-time",
-      "snippet": ""
-    },
-    {
-      "title": "Associate Director - Security & Identity Access",
-      "company": "Novartis",
-      "location": "Hyderabad (Office)",
-      "location_bucket": "hyderabad",
-      "track": "SAP Security Architect",
-      "url": "https://novartis.wd3.myworkdayjobs.com/en-US/Novartis_Careers/job/Hyderabad-Office/Associate-Director---Security---Identity-Access_REQ-10093861",
-      "source": "Novartis (Workday)",
-      "posted": "2026-12-02",
-      "age_days": 30,
+      "age_days": 15,
       "work_type": "Full-time",
       "snippet": ""
     },
